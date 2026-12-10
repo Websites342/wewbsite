@@ -1,4 +1,4 @@
-# Viva Sua Profissão
+# Trilhas da profissão
 Portal de orientação profissional. Site estático (HTML, CSS e JS) para GitHub Pages.
 
 Publicação: Settings → Pages → Branch `main` / pasta raiz.
