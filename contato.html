@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato e Guia de Profissões | Viva Sua Profissão</title>
+<meta name="description" content="Baixe o guia de profissões ou envie sua dúvida para a equipe do Viva Sua Profissão.">
+<meta name="keywords" content="profissões, carreira, orientação profissional, currículo, mercado de trabalho">
+<meta property="og:title" content="Contato e Guia de Profissões | Viva Sua Profissão">
+<meta property="og:description" content="Baixe o guia de profissões ou envie sua dúvida para a equipe do Viva Sua Profissão.">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<meta property="og:image" content="img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo"><div class="wrap">
+<a class="logo" href="index.html"><img src="img/logo.png" alt="Logotipo Trilhas da Profissão: círculo com seta de crescimento e currículo" width="56" height="56"> Viva Sua Profissão</a>
+<button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav aria-label="Principal"><ul id="menu"><li><a href="index.html">Início</a></li><li><a href="trilhas.html">Trilhas</a></li><li><a href="sobre.html">Sobre o Projeto</a></li><li><a href="contato.html" aria-current="page">Contato</a></li></ul></nav>
+</div></header>
+<main id="conteudo">
+<div class="wrap narrow"><h1>Baixe o guia e tire suas dúvidas</h1>
+<p class="lead">Preencha o formulário e receba o guia de profissões.</p>
+<form id="form" novalidate>
+<label for="nome">Nome completo</label><input id="nome" name="nome" type="text" autocomplete="name" required minlength="3"><span class="erro" id="e-nome" role="alert"></span>
+<label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required><span class="erro" id="e-email" role="alert"></span>
+<label for="interesse">Área de interesse</label><select id="interesse" name="interesse" required><option value="">Selecione</option><option>Tecnologia</option><option>Saúde</option><option>Outra</option></select><span class="erro" id="e-interesse" role="alert"></span>
+<label for="msg">Dúvida (opcional)</label><textarea id="msg" name="msg" rows="4"></textarea>
+<button class="btn" type="submit">Enviar e baixar o guia</button>
+<p id="ok" class="ok" role="status" hidden>Obrigado! Recebemos seus dados.</p>
+</form>
+<h2>Outros contatos</h2>
+<ul><li>E-mail: <a href="mailto:contato@vivasuaprofissao.example">contato@vivasuaprofissao.example</a></li>
+<li><a href="https://instagram.com/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://github.com/" rel="noopener" target="_blank">GitHub do projeto</a></li></ul></div>
+</main>
+<footer class="rodape"><div class="wrap">
+<p>© 2026 Viva Sua Profissão — projeto acadêmico.</p>
+<p><a href="contato.html">Fale conosco</a> · <a href="https://instagram.com/" rel="noopener" target="_blank">Instagram</a> · <a href="https://github.com/" rel="noopener" target="_blank">GitHub</a></p>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
