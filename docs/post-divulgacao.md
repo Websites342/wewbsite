@@ -1,5 +1,7 @@
 # 🚀 Trilhas da Profissão — descubra seu futuro!
 
+[![Arte de divulgação do portal Trilhas da Profissão](post-divulgacao.jpeg)](https://websites342.github.io/wewbsite/)
+
 Ainda está em dúvida sobre qual carreira seguir? O **Trilhas da Profissão** é um portal gratuito de orientação profissional, criado para estudantes e jovens que desejam conhecer melhor o mercado de trabalho e se preparar para os primeiros passos da carreira.
 
 ### O que você encontra no portal?
