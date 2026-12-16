@@ -1,5 +1,4 @@
 
-
 (function(){
 var b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
 
@@ -28,6 +27,7 @@ f.addEventListener('submit',function(ev){
     var n=f.nome.value.trim(),
         em=f.email.value.trim();
 
+
     var a=chk('nome',n.length>=3,'Informe seu nome completo.');
     var c=chk('email',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em),'Informe um e-mail válido.');
     var d=chk('interesse',f.interesse.value!=='','Escolha uma área.');
@@ -55,4 +55,3 @@ f.addEventListener('submit',function(ev){
 });
 
 })();
-
