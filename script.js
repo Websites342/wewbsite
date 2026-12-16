@@ -51,6 +51,7 @@ f.addEventListener('submit',function(ev){
 
     }else{
         document.getElementById('ok').hidden=true;
+        
     }
 });
 
